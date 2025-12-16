@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - NEXT Youth Ministry</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="header" class="scrolled">
+        <nav>
+            <a href="index.html" class="logo-container">
+                <img src="NEXT-LOGO.jpg" alt="NEXT Logo" class="logo-image">
+                <div class="logo">NEXT</div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="connect.html">Connect</a></li>
+                <li><a href="service.html">Service</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <h1>Events</h1>
+            <p>What's Happening at NEXT</p>
+        </div>
+    </section>
+
+    <section class="page-section">
+        <div class="page-content">
+            <h2>Upcoming Events</h2>
+            <div class="event-list">
+                <div class="event-item">
+                    <div class="event-item-image">
+                        <img src="DSC00304.JPG" alt="Night of Worship">
+                    </div>
+                    <div class="event-item-content">
+                        <h3>Night of Worship</h3>
+                        <p class="event-item-date">Friday, May 2nd, 2025 | 7:00 PM</p>
+                        <p>Join us for a powerful evening of worship and prayer. We'll be worshiping together, hearing testimonies, and seeking God's presence as a community.</p>
+                        <p><strong>Location:</strong> Youth Center</p>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <div class="event-item-image">
+                        <img src="DSC00312.JPG" alt="Community Service Day">
+                    </div>
+                    <div class="event-item-content">
+                        <h3>Community Service Day</h3>
+                        <p class="event-item-date">Saturday, May 10th, 2025 | 9:00 AM</p>
+                        <p>Make a difference in our local community! We'll be serving at various locations around the city, showing God's love through action.</p>
+                        <p><strong>Location:</strong> Meet at Church</p>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <div class="event-item-image">
+                        <img src="DSC00343.JPG" alt="Game Night">
+                    </div>
+                    <div class="event-item-content">
+                        <h3>Game Night</h3>
+                        <p class="event-item-date">Friday, May 17th, 2025 | 7:00 PM</p>
+                        <p>Epic games, great food, and amazing community! Bring your friends for a night of fun, laughter, and building friendships.</p>
+                        <p><strong>Location:</strong> Youth Center</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p style="font-weight: 700; font-size: 1.1rem; letter-spacing: 2px;">NEXT - THE NEXT GENERATION</p>
+            <p style="margin-top: 1rem;">A Ministry of Community Church of Seattle</p>
+            <p style="margin-top: 0.5rem;">Questions? Email us at next@church.org</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/nextccs/" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/nextccs" target="_blank">Facebook</a>
+                <a href="https://www.youtube.com/@nextccs/" target="_blank">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
